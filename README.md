@@ -8,7 +8,8 @@
 
 <br>
   
-<img width="476" height="357" alt="awww_sherry__1_68" src="https://github.com/user-attachments/assets/2a075b70-f67f-45f6-bf6c-c41fd048b5b1" />
+<img width="400" height="279" alt="ME ME MOUSHLEY HITTING UGLY" src="https://github.com/user-attachments/assets/a31e75b5-a0a2-481b-8612-44ba02f0528c" />
+
 
 
 
