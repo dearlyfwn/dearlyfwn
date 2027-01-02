@@ -13,7 +13,8 @@
 
 <sub>hi can someone explain me the ethel and lana beef im scared to ask people cus theyre mad as hell
 
-<br> 
+<sub>ill make a better github soon as i learn to code a little
 
+<br> 
 
 <sub>[straw ♡ ](https://dearestfwn.straw.page)
