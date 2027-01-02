@@ -17,4 +17,6 @@
 
 <br> 
 
+[![Hits](https://hits.sh/github.com/dearlyfwn/VolleyVision.svg?label=%E2%99%A1%20%20%20%EA%92%B0%20ashleylings&color=edc0d4&labelColor=c791a9)](https://hits.sh/github.com/shukkkur/VolleyVision/)
+
 <sub>[straw ♡ ](https://dearestfwn.straw.page)
