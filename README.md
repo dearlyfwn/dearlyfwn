@@ -20,7 +20,7 @@
 
 <sub>$\color{#edc0d4}{\text{hi can someone explain me the ethel and lana beef im scared to ask people cus theyre mad as hell }}$
 
-<sub>$\color{#edc0d4}{\text{ill make a better github soon as i learn to code a little }}$
+<sub>$\color{#edc0d4}{\text{ill make a better github soon once i learn to code a little }}$
 
 
 
