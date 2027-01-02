@@ -1,5 +1,12 @@
 <div align="center">
 
+<br>
+
+<img width="97" height="31" alt="best viewed with computer blinkie" src="https://github.com/user-attachments/assets/ea2c11e3-ae78-4f1f-90de-8211541c7e6a" />
+
+<br>
+
+<br>
   
 <img width="476" height="357" alt="awww_sherry__1_68" src="https://github.com/user-attachments/assets/2a075b70-f67f-45f6-bf6c-c41fd048b5b1" />
 
